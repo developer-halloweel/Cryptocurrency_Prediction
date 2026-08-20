@@ -1,3 +1,4 @@
+# importing relevant libraries related to keras and tensorflow
 import pandas as pd
 import numpy as numpy
 from keras.models import Sequential
